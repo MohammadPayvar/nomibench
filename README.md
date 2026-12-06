@@ -9,8 +9,9 @@ gene-dense regions and be well studied. Such genes are both nominated more often
 an unmatched comparison rewards discoverability rather than biology. `nomibench` estimates enrichment beyond
 discoverability and calibrates the estimator before the contrast is read.
 
-It is the released code of the benchmark in Payvar M., *A calibrated benchmark of Alzheimer's disease gene
-nominations against summary-data Mendelian randomisation* (manuscript, 2026).
+It is the released code of the benchmark in Payvar M., *Benchmarking gene-level genetic evidence as a reference
+standard for expression- and network-based gene nominations, with an application to Alzheimer's disease*
+(manuscript, 2026).
 
 ## What it does
 
@@ -130,9 +131,16 @@ The frozen aggregate outputs that the reproduction compares against (simulation 
 result tables) are in `repro/paper1/frozen/`, with checksums; they are in the repository and its archived
 releases, not in the Python distributions.
 
+## Terms
+
+In this package, "registered" means fixed in the accompanying paper's dated internal records before the statistics
+were computed; it does not refer to a public registry.
+
 ## Citation
 
-See `CITATION.cff`. Please cite the archived release (Zenodo DOI) and the paper.
+Please cite the archived release, nomibench 1.0.1 (Zenodo, https://doi.org/10.5281/zenodo.24899632), and the
+paper; `CITATION.cff` gives the details. The same Zenodo record holds the paper's analysis code and its dated
+pre-specification records.
 
 ## Licence
 

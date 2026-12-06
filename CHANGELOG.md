@@ -5,6 +5,9 @@
 A patch release. The registered numbers of paper 1 are unchanged: in paper 1's step-20 environment the reproduction
 gives the same 28 passing criteria, line for line, under 1.0.0 and 1.0.1 (`docs/VALIDATION.md`, §0).
 
+Tagged `v1.0.1` and archived on 2026-12-07 (Zenodo, DOI 10.5281/zenodo.24899632) after documentation-only changes: the
+DOI, the paper's current title and a note on the word "registered" in the README. The source tree is unchanged.
+
 **Exact reading of tables (`nomibench.io`, new)**
 - `read_table` and `read_smr` parse floats exactly (`float_precision="round_trip"`). pandas' default parser
   rounds long fixed-notation numbers, and SMR writes P values that way: in paper 1's SMR table it misread 24 of
