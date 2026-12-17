@@ -2,6 +2,6 @@ include README.md LICENSE CHANGELOG.md CITATION.cff .zenodo.json MANIFEST.in REL
 recursive-include tests *.py *.json *.csv *.R *.md
 recursive-include docs *.md
 recursive-include repro *.py *.md
-recursive-include examples *.py
+recursive-include examples *.py *.md
 recursive-include .github *.yml
 global-exclude __pycache__ *.py[cod]

@@ -8,6 +8,11 @@ gives the same 28 passing criteria, line for line, under 1.0.0 and 1.0.1 (`docs/
 Tagged `v1.0.1` and archived on 2026-12-07 (Zenodo, DOI 10.5281/zenodo.24899632) after documentation-only changes: the
 DOI, the paper's current title and a note on the word "registered" in the README. The source tree is unchanged.
 
+Also before the tag: `examples/open_microglia_layers.py`, which reproduces paper 1's Open Targets and Agora estimates
+on its two microglia layers, and their matched negative control, from the paper's Additional files 3 and 5
+(open data) and an optional Agora file that the user downloads (`examples/README.md`), with tests on
+synthetic workbooks (`tests/test_open_example.py`). No data ship with it.
+
 **Exact reading of tables (`nomibench.io`, new)**
 - `read_table` and `read_smr` parse floats exactly (`float_precision="round_trip"`). pandas' default parser
   rounds long fixed-notation numbers, and SMR writes P values that way: in paper 1's SMR table it misread 24 of

@@ -131,6 +131,10 @@ The frozen aggregate outputs that the reproduction compares against (simulation 
 result tables) are in `repro/paper1/frozen/`, with checksums; they are in the repository and its archived
 releases, not in the Python distributions.
 
+The Open Targets and Agora estimates on the two microglia layers need no restricted data:
+`examples/open_microglia_layers.py` reproduces them from the paper's Additional files 3 and 5 (open data), with an
+optional, separately downloaded Agora file for the Agora sets (`examples/README.md`).
+
 ## Terms
 
 In this package, "registered" means fixed in the accompanying paper's dated internal records before the statistics

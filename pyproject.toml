@@ -31,7 +31,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=7"]
+test = ["pytest>=7", "openpyxl>=3.1"]      # openpyxl: the open-data example's tests write .xlsx workbooks
+examples = ["openpyxl>=3.1"]             # examples/open_microglia_layers.py reads the paper's .xlsx files
 parquet = ["pyarrow>=12"]                # only for reading .parquet gene tables on the command line
 
 [project.scripts]

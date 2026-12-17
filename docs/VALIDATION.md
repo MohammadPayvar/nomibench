@@ -11,6 +11,11 @@ fits, and deposits paper 1's frozen aggregate outputs (`CHANGELOG.md`). The repr
 
 **Test suite.** 108 tests (104 fast, 4 slow).
 
+Before the tag, the open-data example (`examples/open_microglia_layers.py`) added five tests on synthetic workbooks,
+113 in all (109 fast, 4 slow). All 113 passed on 17 Dec 2026 with Python 3.13.18, numpy 2.5.5, scipy 1.18.1,
+pandas 3.1.1, statsmodels 0.15.0, patsy 1.0.3, scikit-learn 1.9.1 and openpyxl 3.1.5. The source tree is
+unchanged (§4), so the results below stand.
+
 | Environment | Python | numpy | scipy | pandas | statsmodels | patsy | scikit-learn | Result |
 |---|---|---|---|---|---|---|---|---|
 | Paper 1's step-20 library versions (wheel installed; tests run from the sdist) | 3.11.18 | 2.4.4 | 1.17.1 | 3.0.2 | 0.15.0 | 1.0.3 | 1.8.0 | 106 passed, 2 skipped (the deposit checks: the sdist does not contain the deposit) |
