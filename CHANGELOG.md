@@ -5,7 +5,7 @@
 A patch release. The registered numbers of paper 1 are unchanged: in paper 1's step-20 environment the reproduction
 gives the same 28 passing criteria, line for line, under 1.0.0 and 1.0.1 (`docs/VALIDATION.md`, §0).
 
-Tagged `v1.0.1` and archived on 2026-12-07 (Zenodo, DOI 10.5281/zenodo.24899632) after documentation-only changes: the
+Tagged `v1.0.1` and archived on 2026-12-20 (Zenodo, DOI 10.5281/zenodo.24899632) after documentation-only changes: the
 DOI, the paper's current title and a note on the word "registered" in the README. The source tree is unchanged.
 
 Also before the tag: `examples/open_microglia_layers.py`, which reproduces paper 1's Open Targets and Agora estimates

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use nomibench, please cite the archived release and the paper."
 title: "nomibench: calibrated, discoverability-matched benchmarks of gene nominations against genetic causal support"
 version: 1.0.1
-date-released: 2026-12-07
+date-released: 2026-12-20
 license: BSD-3-Clause
 repository-code: "https://github.com/MohammadPayvar/nomibench"
 doi: 10.5281/zenodo.24899632
